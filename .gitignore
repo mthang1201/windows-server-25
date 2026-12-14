@@ -1,0 +1,7 @@
+/iso/*
+!/iso/.gitkeep
+/.work/
+/output/
+/packer_cache/
+/crash.log
+*.pkrvars.hcl
